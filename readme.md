@@ -54,6 +54,7 @@ entirety.
 
 ### XAI Methods
 
+- [XAI- Foundation Models](https://arxiv.org/abs/2501.12203) - Explainability for Vision Foundation Models: A Survey
 - [Ada-SISE](https://arxiv.org/abs/2102.07799) - Adaptive semantice inpute sampling for explanation.
 - [ALE](https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/rssb.12377) - Accumulated local effects plot.
 - [ALIME](https://link.springer.com/chapter/10.1007/978-3-030-33607-3_49) - Autoencoder Based Approach for Local Interpretability.
