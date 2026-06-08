@@ -158,6 +158,7 @@ entirety.
 - [MAIF/shapash](https://github.com/MAIF/shapash) - SHAP and LIME-based front-end explainer.
 - [PAIR-code/what-if-tool](https://github.com/PAIR-code/what-if-tool) - A tool for Tensorboard or Notebooks which allows investigating model performance and fairness.
 - [slundberg/shap](https://github.com/slundberg/shap) - A Python module for using Shapley Additive Explanations.
+- - [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 
 ## Videos
