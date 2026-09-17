@@ -58,9 +58,9 @@ entirety.
 - [ALE](https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/rssb.12377) - Accumulated local effects plot.
 - [ALIME](https://link.springer.com/chapter/10.1007/978-3-030-33607-3_49) - Autoencoder Based Approach for Local Interpretability.
 - [Anchors](https://ojs.aaai.org/index.php/AAAI/article/view/11491) - High-Precision Model-Agnostic Explanations.
-- [Auditing](https://link.springer.com/article/10.1007/s10115-017-1116-3) - Auditing black-box models.
+- [Auditing](https://link.springer.com/article/10.1007/s10115-017-1116-3) - Detecting indirect influence of features in black-box models.
 - [BayLIME](https://arxiv.org/abs/2012.03058) - Bayesian local interpretable model-agnostic explanations.
-- [Break Down](http://ema.drwhy.ai/breakDown.html#BDMethod) - Break down plots for additive attributions.
+- [Break Down](http://ema.drwhy.ai/breakDown.html#BDMethod) - Plots showing additive attributions of features.
 - [CAM](https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Zhou_Learning_Deep_Features_CVPR_2016_paper.pdf) - Class activation mapping.
 - [CDT](https://ieeexplore.ieee.org/abstract/document/4167900) - Confident interpretation of Bayesian decision tree ensembles.
 - [CICE](https://christophm.github.io/interpretable-ml-book/ice.html) - Centered ICE plot.
@@ -68,14 +68,14 @@ entirety.
 - [Conj Rules](https://www.sciencedirect.com/science/article/pii/B9781558603356500131) - Using sampling and queries to extract rules from trained neural networks.
 - [CP](https://ieeexplore.ieee.org/abstract/document/6597214) - Contribution propogation.
 - [DecText](https://dl.acm.org/doi/abs/10.1145/775047.775113) - Extracting decision trees from trained neural networks.
-- [DeepLIFT](https://ieeexplore-ieee-org.ezproxy.libraries.wright.edu/abstract/document/9352498) - Deep label-specific feature learning for image annotation.
+- [DeepLIFT](https://ieeexplore.ieee.org/abstract/document/9352498) - Deep label-specific feature learning for image annotation.
 - [DTD](https://www.sciencedirect.com/science/article/pii/S0031320316303582) - Deep Taylor decomposition.
 - [ExplainD](https://www.aaai.org/Papers/IAAI/2006/IAAI06-018.pdf) - Explanations of evidence in additive classifiers.
 - [FIRM](https://link.springer.com/chapter/10.1007/978-3-642-04174-7_45) - Feature importance ranking measure.
 - [Fong, et. al.](https://openaccess.thecvf.com/content_iccv_2017/html/Fong_Interpretable_Explanations_of_ICCV_2017_paper.html) - Meaninful perturbations model.
 - [G-REX](https://www.academia.edu/download/51462700/s0362-546x_2896_2900267-220170122-9600-1njrpyx.pdf) - Rule extraction using genetic algorithms.
 - [Gibbons, et. al.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3977175/) - Explain random forest using decision tree.
-- [GoldenEye](https://link-springer-com.ezproxy.libraries.wright.edu/article/10.1007/s10618-014-0368-8) - Exploring classifiers by randomization.
+- [GoldenEye](https://link.springer.com/article/10.1007/s10618-014-0368-8) - Exploring classifiers by randomization.
 - [GPD](https://arxiv.org/abs/0912.1128) - Gaussian process decisions.
 - [GPDT](https://ieeexplore.ieee.org/abstract/document/4938655) - Genetic program to evolve decision trees.
 - [GradCAM](https://openaccess.thecvf.com/content_iccv_2017/html/Selvaraju_Grad-CAM_Visual_Explanations_ICCV_2017_paper.html) - Gradient-weighted Class Activation Mapping.
